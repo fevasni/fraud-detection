@@ -1,0 +1,9 @@
+{
+  "data_path": "../data/data.csv",
+  "ip_country_path": "../data/IpAddress_to_Country.csv",
+  "test_size": 0.2,
+  "random_state": 42,
+  "smote_sampling_strategy": 0.1,
+  "output_dir": "../outputs",
+  "log_dir": "../logs"
+}
